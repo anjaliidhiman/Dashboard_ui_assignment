@@ -74,11 +74,10 @@ class DashboardScreen extends StatelessWidget {
                           child: Row(
                             children: [
                               SizedBox(width: 8),
-
                               Icon(Icons.calendar_month),
-                              SizedBox(width: 8),
+                              SizedBox(width: 12),
                               Icon(Icons.notifications_none_outlined),
-                              SizedBox(width: 8),
+                              SizedBox(width: 12),
                               Icon(Icons.power_settings_new),
                               Spacer(),
                               Icon(Icons.circle),

@@ -1,3 +1,4 @@
+import 'package:dashboard_assignment/core/theme/app_colors.dart';
 import 'package:dashboard_assignment/widgets/sidebar_menu_item.dart';
 import 'package:flutter/material.dart';
 
@@ -20,7 +21,13 @@ class Sidebar extends StatelessWidget {
 
           const SizedBox(height: 5),
 
-          CircleAvatar(radius: 35, backgroundColor: Colors.grey.shade300),
+          CircleAvatar(
+            radius: 35,
+            backgroundColor: AppColors.darkBlue,
+            backgroundImage: NetworkImage(
+              'https://t4.ftcdn.net/jpg/11/66/06/77/360_F_1166067709_2SooAuPWXp20XkGev7oOT7nuK1VThCsN.jpg',
+            ),
+          ),
 
           const SizedBox(height: 10),
 

@@ -1,3 +1,7 @@
+import 'package:dashboard_assignment/widgets/banner_card.dart';
+import 'package:dashboard_assignment/widgets/creater_card.dart';
+import 'package:dashboard_assignment/widgets/performance_cart.dart';
+import 'package:dashboard_assignment/widgets/project_card.dart';
 import 'package:flutter/material.dart';
 
 class MainContent extends StatelessWidget {
@@ -5,10 +9,10 @@ class MainContent extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // final size = MediaQuery.of(context).size;
+    final size = MediaQuery.of(context).size;
     return Container(
       color: Colors.grey.shade200,
-      padding: const EdgeInsets.all(15),
+      padding: const EdgeInsets.only(left: 10, right: 10, bottom: 10),
       child: Column(
         children: [
           const SizedBox(height: 10),
@@ -16,14 +20,7 @@ class MainContent extends StatelessWidget {
           Expanded(
             child: Column(
               children: [
-                Expanded(
-                  child: Container(
-                    decoration: BoxDecoration(
-                      color: Colors.deepPurple,
-                      borderRadius: BorderRadius.circular(20),
-                    ),
-                  ),
-                ),
+                Expanded(child: BannerCard()),
 
                 const SizedBox(height: 10),
 
@@ -33,18 +30,19 @@ class MainContent extends StatelessWidget {
                       Expanded(
                         child: Container(
                           decoration: BoxDecoration(
-                            color: Colors.green,
                             borderRadius: BorderRadius.circular(20),
                           ),
+
+                          child: ProjectCard(),
                         ),
                       ),
                       const SizedBox(width: 15),
                       Expanded(
                         child: Container(
                           decoration: BoxDecoration(
-                            color: Colors.red,
                             borderRadius: BorderRadius.circular(20),
                           ),
+                          child: CreatorsCard(),
                         ),
                       ),
                     ],
@@ -54,9 +52,9 @@ class MainContent extends StatelessWidget {
                 Expanded(
                   child: Container(
                     decoration: BoxDecoration(
-                      color: Colors.deepPurple,
                       borderRadius: BorderRadius.circular(20),
                     ),
+                    child: Image.asset('assets/images/chart.png'),
                   ),
                 ),
               ],
@@ -67,45 +65,3 @@ class MainContent extends StatelessWidget {
     );
   }
 }
-
-
-
-// Row(
-//             children: [
-//               const Text(
-//                 "Home",
-//                 style: TextStyle(
-//                   fontSize: 20,
-//                   fontWeight: FontWeight.w500,
-//                   color: Colors.grey,
-//                 ),
-//               ),
-
-//               const Spacer(),
-
-//               SizedBox(
-//                 width: size.width * 0.3,
-//                 child: TextField(
-//                   decoration: InputDecoration(
-//                     contentPadding: EdgeInsets.symmetric(
-//                       horizontal: 15,
-//                       vertical: 10,
-//                     ),
-//                     hintText: "Search",
-//                     hintStyle: TextStyle(color: Colors.grey),
-//                     suffixIcon: const Icon(
-//                       Icons.search,
-//                       color: Colors.grey,
-//                       size: 20,
-//                     ),
-
-//                     filled: true,
-//                     fillColor: Colors.black,
-//                     border: OutlineInputBorder(
-//                       borderRadius: BorderRadius.circular(15),
-//                     ),
-//                   ),
-//                 ),
-//               ),
-//             ],
-//           ),
