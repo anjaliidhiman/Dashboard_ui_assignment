@@ -1,5 +1,6 @@
-import 'package:dashboard_assignment/widgets/banner_card.dart';
 import 'package:dashboard_assignment/widgets/creater_card.dart';
+import 'package:dashboard_assignment/widgets/mobile_creater_card.dart';
+import 'package:dashboard_assignment/widgets/mobile_project_card.dart';
 import 'package:dashboard_assignment/widgets/project_card.dart';
 import 'package:dashboard_assignment/widgets/tablet_banner_card.dart';
 import 'package:flutter/material.dart';
@@ -14,25 +15,18 @@ class MobileMainContent extends StatelessWidget {
       padding: const EdgeInsets.all(8),
       child: Column(
         children: [
-          // Banner — takes top third
-          const Expanded(flex: 2, child: TabletBannerCard()),
+          TabletBannerCard(),
           const SizedBox(height: 8),
-          // Project card — fixed height on mobile
-          Expanded(
-            flex: 3,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(16),
-              child: const ProjectCard(),
-            ),
+
+          ClipRRect(
+            borderRadius: BorderRadius.circular(16),
+            child: MobileProjectCard(),
           ),
           const SizedBox(height: 8),
           // Creators card
-          Expanded(
-            flex: 2,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(16),
-              child: const CreatorsCard(),
-            ),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(16),
+            child: const MobileCreatorsCard(),
           ),
         ],
       ),
