@@ -1,4 +1,5 @@
 import 'package:dashboard_assignment/controller/dashboard_controller.dart';
+import 'package:dashboard_assignment/core/responsive/mobile_dashboard_responsive.dart';
 import 'package:dashboard_assignment/core/responsive/responsive.dart';
 import 'package:dashboard_assignment/core/responsive/tablet_dashboard_screen.dart';
 import 'package:dashboard_assignment/view/dashboard_screen.dart';
@@ -28,7 +29,7 @@ class MyApp extends StatelessWidget {
       home: ResponsiveLayout(
         desktop: DashboardScreen(),
         tablet: TabletDashboardScreen(),
-        mobile: DashboardScreen(),
+        mobile: MobileDashboardResponsive(),
       ),
     );
   }

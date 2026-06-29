@@ -45,15 +45,6 @@ class TabletMainContent extends StatelessWidget {
                     ),
                   ],
                 ),
-                // const SizedBox(height: 10),
-                // Expanded(
-                //   child: Container(
-                //     decoration: BoxDecoration(
-                //       borderRadius: BorderRadius.circular(20),
-                //     ),
-                //     child: Image.asset('assets/images/chart.png'),
-                //   ),
-                // ),
               ],
             ),
           ),
